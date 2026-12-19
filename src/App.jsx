@@ -15,7 +15,7 @@ function WhatsAppIcon({ size = 16 }) {
 
 function Header() {
   const [open, setOpen] = useState(false)
-  const links = [['About', '#about'], ['Services', '#services'], ['Experience', '#experience'], ['Contact', '#contact']]
+  const links = [['About', '#about'], ['Services', '#services'], ['Experience', '#experience']]
   return <header className="header">
     <div className="container nav-wrap">
       <a href="#home" className="brand" aria-label="Kanav Engineering home">
